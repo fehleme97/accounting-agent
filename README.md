@@ -43,9 +43,12 @@ accounting-agent/
 │   ├── skills/
 │   ├── primeira_chamada.py # Aula 1
 │   └── experimentos.py     # Aula 1: limites do LLM sozinho
+├── notebooks/
+│   └── 01_primeira_chamada.ipynb  # Aula 1 passo a passo (Colab ou VS Code)
 ├── tests/
 └── docs/
-    └── experimentos.md     # registro dos experimentos da Aula 1
+    ├── experimentos.md     # registro dos experimentos da Aula 1
+    └── evidencias/         # saídas reais das execuções
 ```
 
 ## Como executar
@@ -82,6 +85,12 @@ python -m accounting_agent.primeira_chamada   # primeira chamada ao LLM
 python -m accounting_agent.experimentos       # os três experimentos da Aula 1
 pytest                                        # testes (não chamam a API)
 ```
+
+### Notebook no Google Colab
+
+1. Em colab.research.google.com: **Arquivo → Fazer upload de notebook** e escolha `notebooks/01_primeira_chamada.ipynb`.
+2. Clique no ícone 🔑 (Secrets), crie `ANTHROPIC_API_KEY` com a sua chave e ligue **Acesso ao notebook**.
+3. Rode as células em ordem com **Shift+Enter**.
 
 ## Princípios
 
