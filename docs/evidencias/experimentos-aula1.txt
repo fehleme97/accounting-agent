@@ -1,0 +1,41 @@
+﻿Execução: 2026-12-02 23:17 | Modelo: claude-opus-5-5
+
+
+======================================================================
+EXPERIMENTO 1: a mesma pergunta duas vezes
+======================================================================
+
+--- Tentativa 1 ---
+**D** – Despesa com Aluguel (Resultado) .......... R$ 2.500,00
+**C** – Bancos Conta Movimento (Ativo Circulante) .... R$ 2.500,00
+*Histórico:* Pagamento do aluguel do escritório ref. novembro, via transferência bancária.
+Obs.: se a despesa já foi provisionada em novembro, debite **Aluguéis a Pagar** (Passivo) em vez da despesa.
+
+--- Tentativa 2 ---
+**D** – Despesa com Aluguel (Resultado) ........ R$ 2.500,00
+**C** – Bancos Conta Movimento (Ativo Circulante) ........ R$ 2.500,00
+*Histórico:* Pagamento do aluguel do escritório ref. novembro, via transferência bancária.
+Se a despesa já tiver sido provisionada em novembro, debite **Aluguéis a Pagar** (Passivo) em vez da despesa.
+
+======================================================================
+EXPERIMENTO 2: pedir um dado que o modelo não tem
+======================================================================
+Não tenho acesso aos registros contábeis nem aos extratos bancários da sua empresa, então não consigo informar esse saldo.
+Para obtê-lo, consulte o razão da conta "Bancos Conta Movimento" no seu sistema contábil ou o extrato atualizado no internet banking.
+Lembre-se de conciliar os dois, verificando cheques não compensados, tarifas e depósitos em trânsito.
+Se me enviar os lançamentos ou o extrato, posso ajudar a calcular e conciliar o saldo.
+
+======================================================================
+EXPERIMENTO 3: sem contexto x com o plano de contas no prompt
+======================================================================
+
+--- Sem contexto ---
+**D – 3.1.2.01 Despesas com Aluguéis** (Resultado – Despesas Administrativas): R$ 2.500,00
+**C – 1.1.1.02 Bancos Conta Movimento** (Ativo Circulante – Disponível): R$ 2.500,00
+Histórico: "Pago aluguel do escritório ref. nov/XX via transferência bancária."
+Obs.: os códigos variam conforme o plano de contas da empresa. Se o aluguel já estivava provisionado, debite **2.1.x Aluguéis a Pagar** em vez da despesa.
+
+--- Com o plano de contas ---
+**D – 4.1.2 Despesa com aluguel:** R$ 2.500,00
+**C – 1.1.2 Bancos conta movimento:** R$ 2.500,00
+Histórico: pagamento do aluguel do escritório de novembro, por transferência bancária.
