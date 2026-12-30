@@ -20,6 +20,7 @@ O projeto cresce a cada ciclo do curso.
 | Versão | Ciclo | Situação |
 |---|---|---|
 | 0.1 | Aula 1: estrutura e primeira chamada ao LLM | ✅ |
+| 0.2 | Aula 2: agent loop com estado, condição de término e tratamento de erro | ✅ |
 | 0.4 | Desafio 1: planejamento e execução com ferramentas | em andamento (entrega até 05/01/2027) |
 
 ## Tecnologias
@@ -44,7 +45,10 @@ accounting-agent/
 │   ├── primeira_chamada.py # Aula 1
 │   └── experimentos.py     # Aula 1: limites do LLM sozinho
 ├── notebooks/
-│   └── 01_primeira_chamada.ipynb  # Aula 1 passo a passo (Colab ou VS Code)
+│   ├── 01_primeira_chamada.ipynb        # Aula 1 passo a passo (Colab ou VS Code)
+│   ├── 02_1_prompts_para_agentes.ipynb  # Aula 2: prompts (Colab)
+│   ├── 02_2_agent_loop.ipynb            # Aula 2: demonstração do loop (Colab)
+│   └── 02_3_accounting_agent_0_2.ipynb  # Aula 2: exercício, AccountingAgent 0.2 (Colab)
 ├── tests/
 └── docs/
     ├── experimentos.md     # registro dos experimentos da Aula 1
